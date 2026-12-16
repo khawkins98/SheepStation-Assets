@@ -1,0 +1,215 @@
+{
+  "artist": "SheepStation project, original procedural artwork",
+  "license": "Private development use. Redistribution license pending owner review.",
+  "source": "tools/draw.py",
+  "palette": {
+    ".": [
+      "000",
+      0,
+      0
+    ],
+    "#": [
+      "111",
+      15,
+      1
+    ],
+    "w": [
+      "555",
+      0,
+      0
+    ],
+    "s": [
+      "444",
+      12,
+      0
+    ],
+    "m": [
+      "333",
+      13,
+      0
+    ],
+    "b": [
+      "222",
+      14,
+      1
+    ],
+    "k": [
+      "112",
+      15,
+      1
+    ],
+    "d": [
+      "123",
+      14,
+      1
+    ],
+    "a": [
+      "234",
+      6,
+      1
+    ],
+    "c": [
+      "344",
+      7,
+      0
+    ],
+    "g": [
+      "343",
+      8,
+      0
+    ],
+    "l": [
+      "453",
+      1,
+      0
+    ],
+    "y": [
+      "542",
+      1,
+      0
+    ],
+    "o": [
+      "432",
+      2,
+      0
+    ],
+    "r": [
+      "422",
+      3,
+      1
+    ],
+    "t": [
+      "233",
+      9,
+      1
+    ],
+    "p": [
+      "544",
+      12,
+      0
+    ],
+    "q": [
+      "533",
+      11,
+      0
+    ],
+    "h": [
+      "554",
+      0,
+      0
+    ],
+    "e": [
+      "322",
+      14,
+      1
+    ],
+    "f": [
+      "122",
+      14,
+      1
+    ],
+    "n": [
+      "433",
+      13,
+      0
+    ],
+    "i": [
+      "443",
+      12,
+      0
+    ],
+    "X": [
+      "000",
+      15,
+      1
+    ],
+    "0": [
+      "gray-e",
+      0,
+      0
+    ],
+    "1": [
+      "gray-d",
+      12,
+      0
+    ],
+    "2": [
+      "gray-b",
+      12,
+      0
+    ],
+    "3": [
+      "gray-a",
+      13,
+      0
+    ],
+    "4": [
+      "gray-8",
+      13,
+      0
+    ],
+    "5": [
+      "gray-7",
+      13,
+      1
+    ],
+    "6": [
+      "gray-5",
+      14,
+      1
+    ],
+    "7": [
+      "gray-4",
+      14,
+      1
+    ],
+    "8": [
+      "gray-2",
+      15,
+      1
+    ],
+    "9": [
+      "gray-1",
+      15,
+      1
+    ]
+  },
+  "files": {
+    "masters/SheepDisk/SheepDisk-16.png": "46368bc344d613cd990f6e082026bac119949af0bd4ae8f85a785e9db7079569",
+    "masters/SheepDisk/SheepDisk-32.png": "d4b907627940d847401931d96994c6644b4415ed7d8ef9a9e4a6aafb2479bae3",
+    "masters/SheepShell/SheepShell-16.png": "d8b76c6d4cb5711ccb9ea8100654b10e3d483c675928e7a963928698d81809aa",
+    "masters/SheepShell/SheepShell-32.png": "590900ba925e2800fca0a3d4dc50bf9db2a16a0e5ef63e75d337021f84926da8",
+    "masters/ScriptDeck/ScriptDeck-16.png": "d6897d1312ad29ba6c8c54c28b0376a87a464cc24fd8e772251594db29432f7e",
+    "masters/ScriptDeck/ScriptDeck-32.png": "a775335043413bb821271ad6199b3db660a8831cb52d2f3e9538f8e641c411ba",
+    "masters/SheepCommander/SheepCommander-16.png": "5445a732f1a23cec55c28025356b887434a3ea1f2741a4e7e491b55bc8ea7d65",
+    "masters/SheepCommander/SheepCommander-32.png": "29a81db1915e834e62c3e270920c6f5ad81324e8c9e80a8515dc90138be5b543",
+    "masters/SheepArchive/SheepArchive-16.png": "44a32b75e4e70ad9ae1eb0d098787ef8697e45ccb86c33ddadc7f5ab5015631b",
+    "masters/SheepArchive/SheepArchive-32.png": "80bc927f695937b529482629e92acbd6d170ed5d5003951c4cf0e732a8303be6",
+    "masters/SheepPkg/SheepPkg-16.png": "e76afe9fed0f98ed2beea5945574c5773d62196829153b1b73946a8d57f54c22",
+    "masters/SheepPkg/SheepPkg-32.png": "ada132e83bccc5ce8179ea1b54223c99782d0d9a65fc346d0a1b58ac7f3a6fbf",
+    "masters/SheepFetch/SheepFetch-16.png": "cc739e775de56e491be810233f21e92169fed3d2dad1971b4b4ff9dfd6842cf2",
+    "masters/SheepFetch/SheepFetch-32.png": "d1b77bb41dad24bd76d2dc354088cc8a64bec66027b3b9b479b0bf679153b073",
+    "masters/TimeCapsule/TimeCapsule-16.png": "0ba792627e576ed6ee8f89b71dc77c398a5bcc2e929d4687f7378376e8ebb147",
+    "masters/TimeCapsule/TimeCapsule-32.png": "884665314a5b699c8822f3f1d6cdf7a7fe2f344b26a329ce3dcef50ab9654459",
+    "masters/SheepEdit/SheepEdit-16.png": "042b28dda09960a54bea992b46e5413b296979cc9dd48a2f67df8461d2a73178",
+    "masters/SheepEdit/SheepEdit-32.png": "4eb68e9141447a8e124702f4c4cad9d47b117c62d7c594d4fb952e0917f69380",
+    "masters/Scout/Scout-16.png": "08d3d215123340620cdc7af6d3c9923a4324ad271d8b6069c3c7f59f6fd26973",
+    "masters/Scout/Scout-32.png": "1704a55d5d46d449c0f523b0a8d5fb1797341929d2d42d16d5968811938aab88",
+    "masters/WaveDeck/WaveDeck-16.png": "7bcbb2f28a88b599bfc4b6dbec42376230cd4194a9578454c51a91ddfdd6afaf",
+    "masters/WaveDeck/WaveDeck-32.png": "913d4428260f31498acb08c444d19a6c8a2cb90e5720b6c2681038dfe9f25908",
+    "masters/PressCheck/PressCheck-16.png": "34dd423f64bdae8aa525ecc2f93e8ea3b3cfee3dd4142f0c9f2da6ba600d96f4",
+    "masters/PressCheck/PressCheck-32.png": "93ff78d9a37763190fcc66a8c7656396f74c1dc536685f5ef8809ce6a036bd3f",
+    "masters/PressView/PressView-16.png": "cb920b44823fc5deff0dd7aa4ca0391dc5181c4b6e54f211e38d17de13545998",
+    "masters/PressView/PressView-32.png": "0a56150d3fa60adab231b01cab28be2dc1a1575ed9df07406c997c3227e27048",
+    "masters/SheepUpdate/SheepUpdate-16.png": "551bd3b4614ecb183eea78eabb018720cd0a55302b9824d412cc0dfd26c2224f",
+    "masters/SheepUpdate/SheepUpdate-32.png": "8b227150feb3504c6dccf7704cd558aede85b9dca605f810a82291eb20f26ed4",
+    "masters/ScriptDeck/Script-16.png": "a17566f3745f06e07a6ffdbf78ef15684a75384249b09f7838fff1db28e1e1f1",
+    "masters/ScriptDeck/Script-32.png": "d448cadbce7cda53cff0de61ec14d775b6af7b3d7ea6f5d7662f39e25b9a2141",
+    "masters/CueSheet/Desk-16.png": "a9752bece984b15802f04b4bfed39b842acdd7fc6000893c3f9dee3476785e82",
+    "masters/CueSheet/Desk-32.png": "eb0b0cc10a42315692f35733a1595e6e63ceb729d7191689a722a31491c6423b",
+    "masters/CueSheet/Score-16.png": "64d945cf1c3464d34723c3c372e9b88438d1b9039942adc1300bf21e29c795ea",
+    "masters/CueSheet/Score-32.png": "aee79b8615e8f34a1b31344d17b609690c9a2e1a0dbd1a2b667fccb90e0a1f24",
+    "masters/SheepMonitor/Monitor-16.png": "59f42c20e2b93934cfae92548223417c871c124000b1a3957805d7cb7afbe4f7",
+    "masters/SheepMonitor/Monitor-32.png": "92ef1b9a1d0102f12967e2dd54b524e035fcf908d40abe0337bcc8218d746eb1"
+  }
+}
