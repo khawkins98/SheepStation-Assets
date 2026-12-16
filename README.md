@@ -4,7 +4,7 @@ Fifteen applications, two document families and the Sheep Update prototype share
 
 ## Optional checkout
 
-Keep only redistributable or owner-controlled content here. The original masters have no third-party inputs. See [the provenance manifest](artwork.json) for the private-use status and file hashes. Public licensing remains an explicit owner decision.
+Keep only redistributable or owner-controlled content here. The [36 procedural icons](artwork.json) use no third-party inputs. The [illustration and preview manifest](previews/resources.json) records the remaining 16 files separately so icon regeneration preserves their provenance. Run `python3 tools/check.py` after a full LFS pull to check both manifests. Public licensing remains an explicit owner decision.
 
 Use Git LFS with automatic downloads skipped for a new checkout. From this repository, fetch the app you need at the revision pinned by SheepStation-Apps.
 
@@ -12,7 +12,7 @@ Use Git LFS with automatic downloads skipped for a new checkout. From this repos
 git lfs pull --include='masters/CueSheet/**' --exclude=''
 ```
 
-[The drawing program](tools/draw.py) uses the Python standard library. Run `python3 tools/draw.py` from this checkout to regenerate **all** 36 PNGs and update the manifest. Each original pixel becomes a 32 by 32 block, giving 1024 and 512 pixel masters without antialiasing. The files are deliberately small for a first selective-fetch trial. Keep screenshots, binaries, ROMs and guest data elsewhere.
+[The drawing program](tools/draw.py) uses the Python standard library. Run `python3 tools/draw.py` from this checkout to regenerate **all** 36 PNGs and update the manifest. Each original pixel becomes a 32 by 32 block, giving 1024 and 512 pixel masters without antialiasing. The files are deliberately small for a first selective-fetch trial. Keep full screenshots, binaries, ROMs and guest data elsewhere.
 
 ## Discover previews
 

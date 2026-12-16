@@ -170,5 +170,5 @@ if __name__=='__main__':
             (ROOT/path).parent.mkdir(parents=True,exist_ok=True)
             data=render(icon(kind,n),32)
             (ROOT/path).write_bytes(data)
-            manifest['files'][str(path)]=hashlib.sha256(data).hexdigest()
-    (ROOT/'artwork.json').write_text(json.dumps(manifest,indent=2)+'\n')
+            manifest['files'][path.as_posix()]=hashlib.sha256(data).hexdigest()
+    (ROOT/'artwork.json').write_bytes((json.dumps(manifest,indent=2)+'\n').encode('utf-8'))
