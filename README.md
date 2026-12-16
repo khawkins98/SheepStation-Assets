@@ -1,5 +1,7 @@
 # SheepStation Assets
 
+[Contribution guidelines and local Git hooks](CONTRIBUTING.md)
+
 Fifteen applications, two document families and the Sheep Update prototype share graphite outlines and a muted palette. The website mascot inspired the updater’s gold fleece, rose wool, helmet and jet boots. Sage and blue distinguish instrument panels from the warm paper and parcel icons. Large and small sizes are independently drawn. Run `python3 tools/sheet.py /tmp/sheet` to review both grids in color and monochrome on light and dark grounds.
 
 ## Optional checkout
