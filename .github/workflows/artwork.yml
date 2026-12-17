@@ -1,0 +1,26 @@
+name: Artwork integrity
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  artwork:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - name: Verify the full LFS checkout and provenance records
+        run: |
+          git lfs fsck --pointers HEAD
+          git lfs fsck --objects HEAD
+          python3 tools/check.py
+      - name: Exercise commit checks alongside Git LFS
+        run: python3 tools/test-hooks.py --lfs

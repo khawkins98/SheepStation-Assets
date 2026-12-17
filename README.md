@@ -27,3 +27,13 @@ The windows.json values are left, top, width and height in guest pixels. Use the
 The Discover atlas in masters/discover/collections.png is original AI-generated artwork made with OpenAI image generation for this private prototype. Its five rows depict the space sheep, file search, a programming desk, cassette headphones and a printing press. Keep the master and the packed RGB strip in Git LFS. Public use requires owner review.
 
 Run `sh tools/collections.sh` with ImageMagick 7 to regenerate the 82 by 185 RGB strip from the master. Inspect at native size before changing the digest pinned in Apps updates/illustrations.py. This strip is linked into SheepPkg. The 14 application previews remain separate files on disc.
+
+## Artwork integrity CI
+
+The workflow checks the full checkout on pull requests and pushes to main.
+Run `git lfs fsck --pointers HEAD`, `git lfs fsck --objects HEAD`,
+`python3 tools/check.py` and `python3 tools/test-hooks.py --lfs` to repeat
+it locally. The inventory includes every tracked file in masters and previews
+except the two preview metadata files. Each payload needs an LFS entry and
+a matching digest. Source and license fields must be populated. This check
+cannot establish redistribution rights. The workflow publishes no assets.
