@@ -161,7 +161,7 @@ def render(rows,scale):
 
 if __name__=='__main__':
     manifest={'artist':'SheepStation project, original procedural artwork',
-              'license':'Private development use. Redistribution license pending owner review.',
+              'license':'CC-BY-4.0',
               'source':'tools/draw.py','palette':colors,'files':{}}
     from family import kinds
     for app,kind in [(app,app) for app in kinds+['SheepUpdate']]+[('ScriptDeck','Script'),('CueSheet','Desk'),('CueSheet','Score'),('SheepMonitor','Monitor')]:

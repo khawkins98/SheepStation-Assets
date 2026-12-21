@@ -1,29 +1,30 @@
 {
-  "license": "Private development only. Owner review required before redistribution.",
-  "windows": {
-    "source": "Mac OS 9.2.2 Platinum guest windows cropped using windows.json and Apps updates/Previews.swift. See README for fixture details.",
-    "files": {
-      "previews/CueSheet.s16": "671f30a9af09314136092016204efc360836a035cd6129308d87ea947cde44c7",
-      "previews/PressCheck.s16": "8c97156e52f21c561bac39741da7c6da892155194bd5492015ebe81115108e47",
-      "previews/PressView.s16": "4bbbb9192e4815e12839d02649f6b1b75ca0a188d96e2164414fd372b33ebb43",
-      "previews/Scout.s16": "c1ef3a2bebc90fc65006ed8bf45c4b058fd6a7fcdedb8c1d0682002e15760f6b",
-      "previews/ScriptDeck.s16": "135a3ae39795af1c687db27398139cd00edbab308b248e410f5f20d7abadec8e",
-      "previews/SheepArchive.s16": "5950f57835446a703fcf48f90683bf5493fdcc6f6d606bd5cc0314a5f1cd8ba3",
-      "previews/SheepCommander.s16": "d350c8edca34bda1a82479972241f9ea2464035d24dfe986378454c638bcd460",
-      "previews/SheepDisk.s16": "24e8361d0d27d9dcacd648ef1118fb0850e68b4a8ea0444fd5fba82c48edf92d",
-      "previews/SheepEdit.s16": "4c2549ca633137fadd31cfee8478b3df58a1965ffe5e231e4c83940e038944a7",
-      "previews/SheepFetch.s16": "0febbc0573081cde6d61db58915acad05f912527b3cbad6f1e2a3678e4ef640d",
-      "previews/SheepMonitor.s16": "de7fa1c8664873098d54f94aa23d9d575ffaa9391a0a6dd591a16bb1b56b10ce",
-      "previews/SheepShell.s16": "df51b11c064419a0bf52bd413c74acc8937ebc70c761081766a09c7058100c43",
-      "previews/TimeCapsule.s16": "227a322060a3e23a83eb805664ff02c4ab07702319aa5fbe1fc0b692ab18fcfb",
-      "previews/WaveDeck.s16": "4f34a1de30792a8e611910ab970aec409bb2bc4ad7e167d57f87c67d9ae373f8"
-    }
-  },
   "discover": {
     "source": "OpenAI image generation for SheepStation. Packed strip derived by tools/collections.sh.",
     "files": {
       "masters/discover/collections.png": "32ab7bef144529fdcd53752267864e0226fe5d0fad11332d0430506aafa74fe6",
       "previews/collections.rgb": "8dd0063723729d000989af733dc75bee117c5ace2faa85bd5ca3324753c7677f"
+    },
+    "license": "CC-BY-4.0"
+  },
+  "illustrations": {
+    "source": "Original catalog illustrations rendered by tools/previews.py from procedural icons and purpose drawings.",
+    "license": "CC-BY-4.0",
+    "files": {
+      "previews/CueSheet.s16": "dd14ca3b60787a9f1c7376d2930386d28e8a7c8e7a6183c6384dd6e6d759d929",
+      "previews/PressCheck.s16": "2bc3117d1246ab85f71d2493bc958150ee1214080dafd6c5249cca38cf39b76a",
+      "previews/PressView.s16": "dbd7eb84d042b0ff38fcaccf52d020ea83a19cb850638b422a57d989e5eff5ae",
+      "previews/Scout.s16": "495a063932ed4aad4dff100877bf91a72a7b86795a0f9cbde94082d6cdf4b87c",
+      "previews/ScriptDeck.s16": "5435b99b041472f4690fe7765d54dd1a1a284794afb28948a162450220edf3bb",
+      "previews/SheepArchive.s16": "4debb28985c8233b68b24b5f87b5da9f97c2e8e7d3e10081544c2a72500f3d0c",
+      "previews/SheepCommander.s16": "ca87cec80fcebce8f9ee2561292f73dc1c7705cd54e940495e3b167a0bc72b74",
+      "previews/SheepDisk.s16": "23fc98a2f856c6633d7842dd7829ab0f6ced3b918fed499f1d9e3265f12e9c3f",
+      "previews/SheepEdit.s16": "79b266133717236ac9541b6809a2b6fb0bc124af59e07dc553093b305efb5b2b",
+      "previews/SheepFetch.s16": "a6c95a08bb63870c74d664fd43ca666bbdfe501bb6131c01145c1b54815b21a8",
+      "previews/SheepMonitor.s16": "eb825cd1107a344290b6d552fd2db65dc94e7ce53ca34933019e0f25fc86e109",
+      "previews/SheepShell.s16": "6695c74053c8b2b38dcf98259409dbeb638afaa2bc6707ba9234175eb063f62d",
+      "previews/TimeCapsule.s16": "e552afe308936bc280849b8e0c90eafcddfb26ddcb9334f92a278df9b3634cd7",
+      "previews/WaveDeck.s16": "81304edee43d149f763792bdb08ed0e29742bacc78532b57d0ac16d56aa06a29"
     }
   }
 }

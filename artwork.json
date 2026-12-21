@@ -1,6 +1,6 @@
 {
   "artist": "SheepStation project, original procedural artwork",
-  "license": "Private development use. Redistribution license pending owner review.",
+  "license": "CC-BY-4.0",
   "source": "tools/draw.py",
   "palette": {
     ".": [
