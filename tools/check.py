@@ -7,8 +7,9 @@ import subprocess
 root = Path(__file__).resolve().parents[1]
 resources = json.loads((root / 'previews/resources.json').read_bytes())
 files = json.loads((root / 'artwork.json').read_bytes())['files']
-for group in ('illustrations', 'discover'):
-    more = resources[group]['files']
+screenshots = json.loads((root / 'screenshots/manifest.json').read_bytes())
+for manifest in (resources['illustrations'], resources['discover'], screenshots):
+    more = manifest['files']
     if files.keys() & more.keys():
         raise SystemExit('Duplicate resource record')
     files.update(more)

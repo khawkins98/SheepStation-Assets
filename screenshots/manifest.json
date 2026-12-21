@@ -1,0 +1,106 @@
+{
+  "source": "Project captures of SheepStation apps running on Mac OS 9.2.2 with Platinum. The crops show demo or disposable guest data. PNGs preserve the original 360 by 216 preview pixels.",
+  "rights": "Published to demonstrate the applications. These screenshots are outside the CC BY 4.0 artwork grant. Third-party rights remain with their respective holders.",
+  "files": {
+    "screenshots/CueSheet.png": "88323fb6564f6efc6ff38c2926bce6aa467151690f91ed9cb600df460798295d",
+    "screenshots/PressCheck.png": "4dc8fe1f12c671fe825d6c40dfc751c4c4d636c393b1d5365774c9ecc185f8e0",
+    "screenshots/PressView.png": "ac250224898484f89fcd7f45ba838bbe4eaf093ceed15b793c64db305cc555a0",
+    "screenshots/Scout.png": "623e95872b51c4b922afa7aa1248e87e63b81d47b326d86854ff8f4965b98685",
+    "screenshots/ScriptDeck.png": "cea8177afcc001813ed491f2cfcfbda05666cfea37ad9381114e949c0b1e1d1f",
+    "screenshots/SheepArchive.png": "aed150d250fb293667551cd0289049973d62c6b618759926037eed0db1fb72aa",
+    "screenshots/SheepCommander.png": "612726adfb024d23f8ffe53ca402a2b7931fb571e517e5df8ea3ae636a0b5166",
+    "screenshots/SheepDisk.png": "588a997117ef684ea0a5691df55bd2a1ea5f937fd48cf7dfee200f5a3fbc48b7",
+    "screenshots/SheepEdit.png": "933441afce897e423e24cf873aac626db12b546b42261a198b32e714ed7b7dcf",
+    "screenshots/SheepFetch.png": "c6350d58b1e7d2afe1901a3f39aec2c5a731c73f5436fe80bb07c4b6ad037cd3",
+    "screenshots/SheepMonitor.png": "961e4bcf30b1909d2e41185b4a4d6fb7503f12349bc1a35b2d9a3d416c43a650",
+    "screenshots/SheepShell.png": "bbf8d4f118aa3cb0282f10d838cd3cb101a437d8f99302548fdccd778e4dacd7",
+    "screenshots/TimeCapsule.png": "b1c48e5b79b998d124891c1f3cdd72816bc1a39222255ed9faeb829cd604046b",
+    "screenshots/WaveDeck.png": "22326b43b6548f315fc8ba746154b764da39e11b3ac560695a55cd58e11a3e64"
+  },
+  "original_crops": {
+    "CueSheet": [
+      147,
+      170,
+      730,
+      448
+    ],
+    "PressCheck": [
+      133,
+      144,
+      758,
+      500
+    ],
+    "PressView": [
+      177,
+      143,
+      670,
+      501
+    ],
+    "Scout": [
+      152,
+      161,
+      720,
+      466
+    ],
+    "ScriptDeck": [
+      162,
+      202,
+      700,
+      384
+    ],
+    "SheepArchive": [
+      167,
+      174,
+      690,
+      440
+    ],
+    "SheepCommander": [
+      129,
+      141,
+      766,
+      506
+    ],
+    "SheepDisk": [
+      150,
+      133,
+      724,
+      522
+    ],
+    "SheepEdit": [
+      136,
+      131,
+      752,
+      526
+    ],
+    "SheepFetch": [
+      143,
+      157,
+      738,
+      473
+    ],
+    "SheepMonitor": [
+      157,
+      166,
+      710,
+      456
+    ],
+    "SheepShell": [
+      143,
+      138,
+      738,
+      512
+    ],
+    "TimeCapsule": [
+      157,
+      166,
+      710,
+      456
+    ],
+    "WaveDeck": [
+      223,
+      212,
+      578,
+      363
+    ]
+  }
+}

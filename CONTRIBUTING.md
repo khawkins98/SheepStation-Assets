@@ -3,9 +3,11 @@
 Start a feature branch from current `origin/main`. Install Git LFS and run
 `git lfs install --local` for a new clone. Keep the LFS attributes and hooks
 intact. Add only artwork you have permission to share, with provenance in
-the relevant [manifest](README.md). Keep screenshots, binaries, ROMs and
-guest data outside Git. Run `git lfs pull` and `python3 tools/check.py` for a
-full verification. State when you tested a selective checkout only.
+the relevant [manifest](README.md). Limit the screenshot gallery to reviewed
+app-window crops with provenance in its manifest. Keep full guest captures,
+binaries, ROMs and guest data outside Git. Run `git lfs pull` and
+`python3 tools/check.py` for a full verification. State when you tested a
+selective checkout only.
 
 ## Commits, pull requests and squash merges
 

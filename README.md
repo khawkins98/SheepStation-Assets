@@ -8,8 +8,9 @@ Fifteen applications, two document families and the Sheep Update prototype share
 
 The [36 procedural icons](artwork.json) use project-authored pixel designs. The
 [preview and illustration manifest](previews/resources.json) covers the other
-16 files. Run `python3 tools/check.py` after a full LFS pull to verify both
-manifests and every file digest.
+16 catalog files. The [screenshots gallery](screenshots/README.md) shows the
+apps running in Mac OS 9.2.2. Run `python3 tools/check.py` after a full LFS pull
+to verify all three manifests and every file digest.
 
 Use Git LFS with automatic downloads skipped for a new checkout. From this repository, fetch the app you need at the revision pinned by SheepStation-Apps.
 
@@ -42,6 +43,12 @@ Run `sh tools/collections.sh` with ImageMagick 7 to regenerate the 82 by 185
 RGB strip from the master. Inspect at native size before changing the digest
 pinned in Apps `updates/illustrations.py`. This strip is linked into SheepPkg.
 The 14 app illustrations remain separate files on disc.
+
+## Application screenshots
+
+The [gallery](screenshots/README.md) preserves the 14 original window crops
+as PNGs for viewing. These screenshots sit outside the artwork license below.
+They are separate from the artwork shipped on the managed disc.
 
 ## Artwork license and marks
 
